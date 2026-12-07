@@ -114,7 +114,6 @@ export function LocationMap({ className = "" }: { className?: string }) {
         {/* Direction arrows */}
         <g stroke="#6B8663" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round" opacity="0.9">
           <path d="M662 240l40-40M702 200l-3 17 17-3" />
-          <path d="M654 426l52 12M706 438l-13 10 2-16" />
         </g>
 
         {/* Landmark markers */}
@@ -221,7 +220,7 @@ export function LocationMap({ className = "" }: { className?: string }) {
             2 km
           </text>
         </g>
-        <text x="400" y="470" textAnchor="middle" fill="#173B2C" fontSize="8" letterSpacing="1.6" opacity="0.3">
+        <text x="400" y="522" textAnchor="middle" fill="#173B2C" fontSize="8" letterSpacing="1.6" opacity="0.38">
           ILLUSTRATED MAP · NOT TO SCALE
         </text>
       </svg>
