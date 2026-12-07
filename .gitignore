@@ -1,0 +1,34 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# local data & generated files
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# env files
+.env
+.env*.local
+
+# original photo library (optimised copies live in public/images)
+/images/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# editor
+.vscode/
+.idea/
